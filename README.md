@@ -1,16 +1,63 @@
-# React + Vite
+# FloodPath – Urban Flood Management and Safe Navigation Platform
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+## About the Project
+FloodPath is a full-stack web-based urban flood disaster management platform designed to help users identify flood-affected areas, find safe alternative routes, report flooded locations, and locate nearby relief centres. It aims to improve public safety by providing accessible flood-related information and navigation support.
 
-Currently, two official plugins are available:
+## Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+### Public User Module
+- Interactive map displaying flood-affected areas.
+- Search for safe alternative routes.
+- Report flooded locations.
+- Locate nearby relief centres.
+- Access emergency helpline information.
+- View updated flood-related information.
 
-## React Compiler
+### Admin Module
+- Secure admin login.
+- Add, update, and manage flood information.
+- Verify citizen-submitted flood reports.
+- Manage relief centre details.
+- Manage user information.
+- Send emergency email alerts.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## Technologies Used
 
-## Expanding the ESLint configuration
+**Frontend:**
+- React.js
+- Vite
+- React-Leaflet
+- HTML, CSS, JavaScript
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+**Backend:**
+- Node.js
+- Express.js
+
+**Database:**
+- MySQL
+
+**External Services:**
+- OpenStreetMap
+- OSRM (Open Source Routing Machine)
+- Nominatim Geocoding API
+- Nodemailer with SMTP
+
+## How It Works
+1. Users access the application and view flood-related information on an interactive map.
+2. Users can search for routes, report flooded locations, and find relief centres.
+3. Admins manage flood information and verify reports submitted by users.
+4. Emergency email alerts help communicate important flood-related updates.
+
+## Project Objective
+The main objective of FloodPath is to provide a centralized platform for flood monitoring, safe navigation, public reporting, and relief centre information to support better urban flood disaster management.
+
+## Future Enhancements
+- Integration of IoT-based water level sensors.
+- Real-time flood monitoring and advanced prediction.
+- Improved route updates based on changing flood conditions.
+- Mobile application support.
+
+## Author
+**SnehaaU**
+
+GitHub: https://github.com/SnehaaU
