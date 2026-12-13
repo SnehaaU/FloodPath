@@ -1,0 +1,292 @@
+/* ============================================================
+   ADMIN LOGIN PAGE
+   Distinct theme: deep navy + amber accent (vs. teal user login)
+   ============================================================ */
+
+.admin-login-page {
+  min-height: 100vh;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  background: #fff;
+  color: #10202e;
+  font-family: 'Inter', 'Segoe UI', system-ui, sans-serif;
+}
+
+/* ============================================================
+   LEFT — VISUAL PANEL
+   ============================================================ */
+.admin-visual {
+  position: relative;
+  background:
+    radial-gradient(700px 500px at 15% 15%, rgba(240, 180, 90, 0.14), transparent 60%),
+    radial-gradient(600px 400px at 90% 90%, rgba(80, 110, 150, 0.28), transparent 60%),
+    linear-gradient(150deg, #0a1a2b, #12283d);
+  color: #f1f5f9;
+  padding: 42px 9%;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  min-height: 100vh;
+}
+
+/* subtle grid pattern overlay */
+.admin-visual::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background-image:
+    linear-gradient(rgba(255, 255, 255, 0.03) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255, 255, 255, 0.03) 1px, transparent 1px);
+  background-size: 44px 44px;
+  pointer-events: none;
+}
+
+.admin-back {
+  position: relative;
+  background: rgba(255, 255, 255, 0.08);
+  border: 1px solid rgba(255, 255, 255, 0.18);
+  color: #e8eef4;
+  padding: 8px 14px;
+  border-radius: 999px;
+  font-size: 12px;
+  font-weight: 600;
+  cursor: pointer;
+  width: fit-content;
+  margin-bottom: 26px;
+  transition: background 0.2s, border-color 0.2s;
+}
+
+.admin-back:hover {
+  background: rgba(255, 255, 255, 0.16);
+  border-color: rgba(240, 180, 90, 0.5);
+}
+
+.admin-brand {
+  position: relative;
+  font-size: 25px;
+  font-weight: 800;
+  letter-spacing: -1px;
+}
+
+.admin-message {
+  position: relative;
+  max-width: 490px;
+  margin: 45px auto;
+}
+
+.admin-eyebrow {
+  font-size: 10px;
+  letter-spacing: 2.5px;
+  font-weight: 800;
+  color: #f0b45a;               /* amber accent */
+}
+
+.admin-message h1 {
+  font-size: clamp(34px, 4vw, 51px);
+  line-height: 1.15;
+  letter-spacing: -2px;
+  margin: 20px 0;
+  color: #ffffff;
+}
+
+.admin-message > p {
+  color: #b7c6d3;
+  line-height: 1.8;
+  font-size: 14px;
+  margin-bottom: 30px;
+}
+
+.admin-feature {
+  font-size: 13px;
+  margin: 16px 0;
+  color: #e3ecf3;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.admin-footer {
+  position: relative;
+  color: #8fa0b1;
+  font-size: 11px;
+}
+
+/* ============================================================
+   RIGHT — FORM PANEL
+   ============================================================ */
+.admin-form-side {
+  display: grid;
+  place-items: center;
+  padding: 35px;
+  background: #fafbfc;
+}
+
+.admin-form {
+  width: 100%;
+  max-width: 400px;
+}
+
+.admin-small-label {
+  font-size: 10px;
+  letter-spacing: 2.5px;
+  font-weight: 800;
+  color: #8a6a24;
+  display: inline-block;
+  padding: 4px 10px;
+  background: #fdf3dd;
+  border-radius: 4px;
+}
+
+.admin-form h2 {
+  font-size: 29px;
+  letter-spacing: -1px;
+  margin: 14px 0 8px;
+  color: #0a1a2b;
+}
+
+.admin-description {
+  color: #7d8a97;
+  font-size: 13px;
+  margin-bottom: 24px;
+  line-height: 1.55;
+}
+
+/* ---------- Error banner ---------- */
+.admin-error {
+  background: #fdecec;
+  border: 1px solid #f6c5c5;
+  color: #b02a2a;
+  font-size: 12.5px;
+  padding: 11px 14px;
+  border-radius: 8px;
+  margin-bottom: 6px;
+  line-height: 1.5;
+}
+
+/* ---------- Inputs ---------- */
+.admin-form label {
+  display: block;
+  font-size: 12px;
+  font-weight: 700;
+  margin: 18px 0 9px;
+  color: #1d2d3d;
+}
+
+.admin-form input {
+  width: 100%;
+  padding: 14px;
+  border: 1px solid #dce2e8;
+  border-radius: 8px;
+  background: #ffffff;
+  color: #10202e;
+  outline: none;
+  font-size: 13px;
+  transition: border-color 0.15s, box-shadow 0.15s;
+}
+
+.admin-form input:focus {
+  border-color: #c98f2c;
+  box-shadow: 0 0 0 3px rgba(201, 143, 44, 0.15);
+}
+
+/* ---------- Password field ---------- */
+.admin-password-field {
+  display: flex;
+  align-items: center;
+  position: relative;
+}
+
+.admin-password-field input {
+  padding-right: 65px;
+}
+
+.admin-password-toggle {
+  position: absolute;
+  right: 12px;
+  border: 0;
+  background: transparent;
+  color: #8a6a24;
+  font-size: 11px;
+  font-weight: 700;
+  cursor: pointer;
+  padding: 6px;
+}
+
+.admin-password-toggle:hover {
+  color: #c98f2c;
+}
+
+/* ---------- Submit button ---------- */
+.admin-submit {
+  width: 100%;
+  padding: 15px;
+  border: 0;
+  border-radius: 8px;
+  margin-top: 24px;
+  background: linear-gradient(135deg, #102b3f, #0a1a2b);
+  color: #f0b45a;
+  font-size: 13px;
+  font-weight: 800;
+  letter-spacing: 0.3px;
+  cursor: pointer;
+  transition: transform 0.15s, box-shadow 0.2s, opacity 0.2s;
+  box-shadow: 0 6px 18px rgba(10, 26, 43, 0.22);
+}
+
+.admin-submit:hover:not(:disabled) {
+  transform: translateY(-1px);
+  box-shadow: 0 10px 26px rgba(10, 26, 43, 0.32);
+  background: linear-gradient(135deg, #143957, #102b3f);
+}
+
+.admin-submit:disabled {
+  opacity: 0.7;
+  cursor: not-allowed;
+}
+
+/* ---------- Switch to user login ---------- */
+.admin-switch {
+  text-align: center;
+  font-size: 12px;
+  color: #738494;
+  margin-top: 24px;
+}
+
+.admin-switch button {
+  background: none;
+  border: 0;
+  color: #c98f2c;
+  font-weight: 700;
+  cursor: pointer;
+  padding: 0;
+}
+
+.admin-switch button:hover {
+  text-decoration: underline;
+}
+
+/* ============================================================
+   RESPONSIVE
+   ============================================================ */
+@media (max-width: 750px) {
+  .admin-login-page {
+    grid-template-columns: 1fr;
+  }
+
+  .admin-visual {
+    min-height: auto;
+    padding: 28px 25px;
+  }
+
+  .admin-message {
+    margin: 40px 0 25px;
+  }
+
+  .admin-message h1 {
+    font-size: 32px;
+  }
+
+  .admin-form-side {
+    padding: 40px 25px;
+  }
+}
