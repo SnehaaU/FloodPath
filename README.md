@@ -1,4 +1,4 @@
-# FloodPath – Urban Flood Management and Safe Navigation Platform
+# FloodPath – A Smart flood route and safety management system.
 
 ## About the Project
 FloodPath is a full-stack web-based urban flood disaster management platform designed to help users identify flood-affected areas, find safe alternative routes, report flooded locations, and locate nearby relief centres. It aims to improve public safety by providing accessible flood-related information and navigation support.
